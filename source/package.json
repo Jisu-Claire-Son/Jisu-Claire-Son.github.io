@@ -2,7 +2,7 @@
   "name": "jisu-claire-son-portfolio",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "node -e \"require('fs').rmSync('../assets',{recursive:true,force:true})\" && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
