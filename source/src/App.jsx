@@ -93,7 +93,7 @@ export default function App() {
           <div className="wrap">
             <h2 id="demos-title">재현 데모</h2>
             <p className="section-lead">
-              실제 사이트가 닫혀 화면을 보여 드릴 수 없어, 실무에서 반복해 만들던 화면을 회사 코드 없이 React로 새로 만들었습니다.
+              실제 사이트가 닫혀 화면을 보여 드릴 수 없어, 실무에서 반복해 만들던 화면을 회사 코드 없이 AI 코딩 도구로 새로 만들었습니다.
               상품과 문구는 모두 가상입니다.
             </p>
             <CampaignDemo />
@@ -110,7 +110,7 @@ export default function App() {
                 <span className="badge">{sideProject.status}</span>
               </div>
               <p className="side-sub">{sideProject.subtitle}</p>
-              <p className="side-stack"><span className="sr-only">사용 기술: </span>{sideProject.stack}</p>
+              <p className="side-stack"><span className="sr-only">만든 방식: </span>{sideProject.stack}</p>
               <ul className="tasks">
                 {sideProject.points.map((t) => <li key={t}>{t}</li>)}
               </ul>
@@ -156,7 +156,7 @@ export default function App() {
 
       <footer className="site-footer">
         <div className="wrap">
-          <p>© 2026 손지수. 이 사이트는 React와 Vite로 직접 만들었습니다.</p>
+          <p>© 2026 손지수. 이 사이트는 AI 코딩 도구(Claude Code)로 만들었습니다.</p>
         </div>
       </footer>
     </>

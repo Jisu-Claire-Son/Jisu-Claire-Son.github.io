@@ -23,7 +23,7 @@ export const highlights = [
 
 export const skills = [
   { group: '마크업 · 스타일', items: ['HTML5 시맨틱 마크업', 'CSS 반응형 레이아웃', 'PC·모바일 분리 퍼블리싱'] },
-  { group: '스크립트', items: ['JavaScript', 'jQuery', 'React (이 사이트, 함께 기록)', 'Vue.js 경험'] },
+  { group: '스크립트', items: ['JavaScript', 'jQuery'] },
   { group: '커머스 플랫폼', items: ['Shopify 섹션 개발 · Liquid 커스텀', '카페24', '자체 구축 몰 운영'] },
   { group: '웹 접근성', items: ['WCAG 기반 검수', 'WAI-ARIA 패턴 구현', 'CCA · 스크린리더(JAWS) 테스트'] },
   { group: '협업 · 도구', items: ['Git', 'Figma · Zeplin · Photoshop', 'Jira · Confluence · Notion'] },
@@ -107,7 +107,7 @@ export const sideProject = {
   title: '함께 기록',
   subtitle: '가족이 같은 육아 기록을 실시간으로 함께 남기는 앱 (PWA)',
   status: '일부 구현',
-  stack: 'React · TypeScript · Vite · Supabase · PWA',
+  stack: 'AI 코딩 도구(Claude Code)로 제작 · 앱 구성: React, Supabase, PWA',
   points: [
     '직접 써 본 육아 기록 앱의 불편한 점을 정리해 개선판으로 기획',
     '탭 한 번에 바로 저장하고 5초 안에 되돌리는 원탭 기록, 밤 시간 자동 밤 모드',
