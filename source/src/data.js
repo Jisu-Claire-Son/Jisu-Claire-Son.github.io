@@ -115,6 +115,14 @@ export const sideProject = {
     'AI 코딩 도구(Claude Code)로 화면 설계부터 구현까지 진행 중',
   ],
   repo: 'https://github.com/Jisu-Claire-Son/together-log',
+  demo: '/together-log/',
+  demoNote: '체험판은 메일 없이 들어가고, 남긴 기록은 지금 쓰는 브라우저에만 저장됩니다. 메일 칸에는 아무 주소나 넣으면 됩니다.',
+  shots: [
+    { src: '/images/hamkke-start.png', alt: '시작 화면. 이메일 입력 칸과 체험 모드로 시작하기 버튼' },
+    { src: '/images/hamkke-home.png', alt: '홈 화면(밤 모드). 수면 타이머와 분유, 이유식, 기저귀, 체온 등 원탭 기록 버튼' },
+    { src: '/images/hamkke-timeline.png', alt: '오늘 타임라인. 분유, 잔 시간, 기저귀 합계와 시간순 기록 목록' },
+    { src: '/images/hamkke-recipe.png', alt: '레시피 화면. 있는 재료를 골라 월령에 맞는 이유식 레시피를 추천' },
+  ],
 };
 
 export const career = [

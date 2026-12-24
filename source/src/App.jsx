@@ -114,7 +114,16 @@ export default function App() {
               <ul className="tasks">
                 {sideProject.points.map((t) => <li key={t}>{t}</li>)}
               </ul>
-              <a className="btn-link" href={sideProject.repo}>GitHub 저장소 보기<span className="sr-only"> (together-log)</span></a>
+              <ul className="shots">
+                {sideProject.shots.map((sh) => (
+                  <li key={sh.src}><img src={sh.src} alt={sh.alt} width="390" height="844" loading="lazy" /></li>
+                ))}
+              </ul>
+              <p className="note">{sideProject.demoNote}</p>
+              <div className="side-links">
+                <a className="btn-primary" href={sideProject.demo}>체험판 열기<span className="sr-only"> (함께 기록)</span></a>
+                <a className="btn-link" href={sideProject.repo}>GitHub 저장소 보기<span className="sr-only"> (together-log)</span></a>
+              </div>
             </article>
           </div>
         </section>

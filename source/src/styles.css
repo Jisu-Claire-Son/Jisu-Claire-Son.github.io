@@ -202,3 +202,13 @@ html { scroll-behavior: smooth; scroll-padding-top: 72px; }
 .field input:not([type]), .field select { width: 100%; min-width: 0; }
 @media (max-width: 480px) { .demo { padding: 16px; } .preview-scroll { padding: 10px; } }
 .pv-scale { font-size: 13px; color: var(--ink-2); text-align: right; margin-bottom: 8px; }
+
+/* 함께 기록 화면 */
+.side-card { max-width: none; }
+.shots { list-style: none; padding: 0; margin: 18px 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.shots img { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid var(--line); }
+.side-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 16px; }
+.side-links .btn-link { margin-top: 0; }
+.btn-primary { display: inline-block; background: var(--brand); color: #fff; font-weight: 700; text-decoration: none; padding: 10px 18px; border-radius: 10px; }
+.btn-primary:hover { background: var(--brand-2); }
+@media (max-width: 760px) { .shots { grid-template-columns: repeat(2, 1fr); } }
